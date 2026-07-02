@@ -1,0 +1,47 @@
+/* ================= NAVIGATION ================= */
+
+nav {
+  background-color: #8b0000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 15px;
+}
+
+/* Left Side */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  font-family: "Times New Roman", serif;
+  font-style: italic;
+}
+
+/* Right Side */
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+/* Navigation Links */
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  scale: 1.1;
+  color: gold;
+}
+
+header {
+  background-color: #fff8e7;
+  text-align: center;
+  padding: 30px;
+}
